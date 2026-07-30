@@ -1,0 +1,174 @@
+{
+  "pages": [
+    {
+      "page_num": 0,
+      "extracted_targets": [
+        {
+          "id": "gas_meter_1",
+          "label_text": "gas meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1543.0,
+            "y0": 122.0,
+            "x1": 1549.33,
+            "y1": 162.0
+          },
+          "terminal_coordinate": {
+            "x": 1535.56,
+            "y": 196.24
+          }
+        },
+        {
+          "id": "gas_meter_2",
+          "label_text": "gas meter flat 7",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1290.67,
+            "y0": 1473.33,
+            "x1": 1297.0,
+            "y1": 1535.33
+          },
+          "terminal_coordinate": {
+            "x": 1326.4,
+            "y": 1570.18
+          }
+        },
+        {
+          "id": "gas_meter_3",
+          "label_text": "gas meter flat 5",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1296.33,
+            "y0": 1715.67,
+            "x1": 1302.67,
+            "y1": 1777.33
+          },
+          "terminal_coordinate": {
+            "x": 1321.9,
+            "y": 1785.64
+          }
+        },
+        {
+          "id": "gas_meter_4",
+          "label_text": "gas meter flat 6",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1296.33,
+            "y0": 1932.67,
+            "x1": 1302.67,
+            "y1": 1994.33
+          },
+          "terminal_coordinate": {
+            "x": 1323.16,
+            "y": 1974.46
+          }
+        },
+        {
+          "id": "gas_meter_5",
+          "label_text": "gas meter flat 4",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1270.33,
+            "y0": 2040.0,
+            "x1": 1276.67,
+            "y1": 2102.0
+          },
+          "terminal_coordinate": {
+            "x": 1321.72,
+            "y": 2028.1
+          }
+        },
+        {
+          "id": "electric_meter_6",
+          "label_text": "electric meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1249.33,
+            "y0": 122.0,
+            "x1": 1255.33,
+            "y1": 174.33
+          },
+          "terminal_coordinate": {
+            "x": 1276.36,
+            "y": 248.26
+          }
+        },
+        {
+          "id": "gas_meter_7",
+          "label_text": "gas meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 1125.67,
+            "y0": 122.0,
+            "x1": 1132.0,
+            "y1": 162.0
+          },
+          "terminal_coordinate": {
+            "x": 1279.42,
+            "y": 157.9
+          }
+        },
+        {
+          "id": "electric_meter_8",
+          "label_text": "electric meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 954.67,
+            "y0": 572.0,
+            "x1": 960.67,
+            "y1": 624.33
+          },
+          "terminal_coordinate": {
+            "x": 931.48,
+            "y": 502.78
+          }
+        },
+        {
+          "id": "gas_meter_9",
+          "label_text": "gas meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 763.67,
+            "y0": 97.33,
+            "x1": 770.0,
+            "y1": 137.33
+          },
+          "terminal_coordinate": {
+            "x": 755.98,
+            "y": 171.58
+          }
+        },
+        {
+          "id": "electric_meter_10",
+          "label_text": "electric meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 764.0,
+            "y0": 572.0,
+            "x1": 770.0,
+            "y1": 624.33
+          },
+          "terminal_coordinate": {
+            "x": 789.64,
+            "y": 500.98
+          }
+        },
+        {
+          "id": "gas_meter_11",
+          "label_text": "gas meter",
+          "floor_number": 0,
+          "label_bbox": {
+            "x0": 636.67,
+            "y0": 97.33,
+            "x1": 643.0,
+            "y1": 137.33
+          },
+          "terminal_coordinate": {
+            "x": 628.9,
+            "y": 171.58
+          }
+        }
+      ]
+    }
+  ]
+}
